@@ -1,12 +1,24 @@
+
 package streams;
 
 /**
- * Configuration constants for StreamAnalytics.
+ * Configuration class containing constants
+ * used by Java Stream operations.
+ *
+ * @author Roshan
  */
-public class StreamConfig {
+public final class StreamConfig {
 
     /**
-     * Minimum grade threshold for high-scoring students (should be 70).
+     * Grade threshold used to identify
+     * high-scoring students.
      */
-    public static final int GRADE_THRESHOLD = 999;
+    public static final int GRADE_THRESHOLD = 70;
+
+    /**
+     * Private constructor prevents instantiation.
+     */
+    private StreamConfig() {
+        // Utility class - no instances required.
+    }
 }
